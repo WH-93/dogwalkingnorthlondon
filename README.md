@@ -76,6 +76,18 @@ goes live. Search the codebase for `PLACEHOLDER` to find every spot.
 10. **LocalBusiness schema** — deliberately has NO address (none fabricated).
     If you add a real street address to the site, add it to the JSON-LD too.
 
+## Images & licensing
+
+- `assets/img/logo.png` — AI-generated logo mark (OpenAI gpt-image-2): dog +
+  London skyline (Big Ben, Shard, Gherkin), deep green / orange / cream palette.
+  Regenerate if you want a different look; keep it square for the header/favicon.
+- `assets/img/hero-parliament-hill.jpg` — "London from Parliament Hill" by
+  Duncan Harris, CC BY 2.0, via Wikimedia Commons
+  (https://commons.wikimedia.org/wiki/File:Flickr_-_Duncan~_-_London_from_Parliament_Hill_(1).jpg).
+  Hero background is dark-overlaid, so a wide skyline shot works best.
+- All other photos (about, gallery, walk posts) are free-license Unsplash demo
+  photos and should be replaced with real walk photos before go-live.
+
 ## Design system
 
 - Deep green base (`#14352a`), cream sections (`#faf6ee`), orange (`#e87c2a`)

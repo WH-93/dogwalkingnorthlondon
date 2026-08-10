@@ -104,10 +104,14 @@ def main():
             except Exception as e:
                 problems.append(f"{route}: JSON-LD parse error: {e}")
 
-        # Internal links point at real pages
+        # Internal links point at real pages / assets
         for href in re.findall(r'href="(/[^"]*)"', html):
             href = href.split("#")[0]
-            if href.startswith("/css/") or href.startswith("/js/") or href == "/thanks.html":
+            if href == "/thanks.html":
+                continue
+            if href.startswith(("/css/", "/js/", "/assets/")):
+                if not os.path.exists(os.path.join(ROOT, href.lstrip("/"))):
+                    problems.append(f"{route}: broken asset link -> {href}")
                 continue
             target = page_path(href)
             if not os.path.exists(target):

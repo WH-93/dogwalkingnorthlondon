@@ -95,6 +95,7 @@ p:last-child { margin-bottom: 0; }
 
 .brand { display: flex; align-items: center; gap: 10px; }
 .brand svg { width: 34px; height: 34px; flex: 0 0 auto; }
+.brand-logo { width: 40px; height: 40px; border-radius: 10px; flex: 0 0 auto; object-fit: cover; }
 .brand-name {
   font-family: var(--font-head);
   font-weight: 900;
@@ -216,6 +217,11 @@ p:last-child { margin-bottom: 0; }
 .section { padding: 72px 0; }
 .section-alt { background: var(--cream); }
 .section-head { max-width: 760px; margin-bottom: 36px; }
+
+/* Welcome logo block */
+.welcome-grid { display: grid; grid-template-columns: 300px 1fr; gap: 48px; align-items: center; }
+.welcome-logo img { width: 100%; height: auto; border-radius: 20px; box-shadow: var(--shadow); }
+.welcome-sub { font-size: 1.35rem; color: var(--green-700); font-weight: 800; }
 
 /* ---------- Areas / service link grids ---------- */
 
@@ -500,6 +506,8 @@ p:last-child { margin-bottom: 0; }
   .main-nav ul { flex-direction: column; align-items: stretch; gap: 2px; }
   .dropdown { position: static; box-shadow: none; border: 0; background: rgba(255,255,255,0.06); margin: 4px 0 8px; min-width: 0; }
   .dropdown a { color: #d8e8df; }
+  .dropdown a:active { background: rgba(255,255,255,0.12); }
+  .dropdown .all-services { color: #9fd0b4; }
   .header-phone { display: none; }
   .grid-3, .grid-2 { grid-template-columns: 1fr; }
   .link-grid { grid-template-columns: 1fr; }
@@ -507,4 +515,33 @@ p:last-child { margin-bottom: 0; }
   .footer-grid { grid-template-columns: 1fr; }
   .hero { padding: 64px 0 56px; }
   .section { padding: 52px 0; }
+  .welcome-grid { grid-template-columns: 1fr; gap: 26px; }
+  .welcome-logo { max-width: 280px; margin: 0 auto; }
+}
+
+@media (max-width: 480px) {
+  .header-inner { padding: 0 14px; gap: 8px; }
+  .brand-name { font-size: 0.92rem; }
+  .brand-name span { display: none; }
+  .brand-logo { width: 36px; height: 36px; }
+  .btn { padding: 12px 18px; font-size: 0.94rem; }
+  h1 { font-size: 1.85rem; }
+  .hero { padding: 48px 0 40px; }
+  .hero-sub { font-size: 1.02rem; }
+  .hero-actions .btn { width: 100%; text-align: center; }
+  .review-badge { font-size: 0.85rem; padding: 8px 14px; }
+  .section { padding: 42px 0; }
+  .page-hero { padding: 44px 0 38px; }
+  .cta-strip { padding: 26px 20px; }
+  .form-card { padding: 22px 16px; }
+  .gallery-track figure { flex: 0 0 min(280px, 80vw); }
+  .gallery-track img { width: 100%; }
+  .gallery-track figcaption { font-size: 0.8rem; }
+  .trust-item { padding: 20px 14px; }
+  .link-grid a { padding: 12px; }
+  .float-contact { right: 12px; bottom: 12px; gap: 8px; }
+  .float-contact a { width: 48px; height: 48px; }
+  .float-contact a svg { width: 22px; height: 22px; }
+  .footer-bottom .container { flex-direction: column; text-align: center; gap: 6px; }
+  .form-note { font-size: 0.78rem; }
 }
